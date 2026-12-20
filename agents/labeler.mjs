@@ -6,7 +6,7 @@ import { AgentWorkflowRunner } from "@future-agi/omega-core/workflow";
 import { FileMemoryStore } from "@future-agi/omega-memory";
 import { appendFileSync, mkdirSync } from "node:fs";
 import { join } from "node:path";
-import { getUnlabeledIssues } from "../utils/github.mjs";
+import { labelIssue, getUnlabeledIssues } from "../utils/github.mjs";
 
 const STATE_DIR = "state";
 const RUNS_DIR = "runs";
@@ -115,7 +115,10 @@ export async function runLabelerStep() {
     });
 
     state.lastIssueCheckedAt = issue.created_at;
-    state.labeledIssues.push({ number: issue.number, label: "question" });
+    const lbl = classify(issue.title, issue.body);
+    const ok = await labelIssue(issue.number, lbl, process.env.GITHUB_TOKEN);
+    log(`GitHub label ${lbl} on issue #${issue.number}: ${ok ? "ok" : "FAILED"}`);
+    state.labeledIssues.push({ number: issue.number, label: lbl });
     await saveState(state);
     writeProcessed(state.labeledIssues);
     log(`issue #${issue.number} labeled and checkpoint saved`);

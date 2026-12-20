@@ -1,33 +1,16 @@
-import fetch from "node-fetch";
 import { config } from "./config.mjs";
 
 let mockIssueId = 100;
 
-export async function getUnlabeledIssues(since) {
-  if (process.env.DRY_RUN === 'true') {
-    // Mock: return several fake issues for mock mode
-    return [1,2,3,4,5].map(i => ({
-      number: 100 + i,
-      title: `Mock Issue #${i}`,
-      body: `Body for mock issue #${i}`,
-      created_at: new Date(Date.now() - i * 60000).toISOString(),
-      labels: [],
-    }));
+export async function getUnlabeledIssues() {
+  if (process.argv.includes("--mock")) {
+    const out = [];
+    for (let i = 1; i <= 5; i++) {
+      out.push({ number: 100 + i, title: `Mock Issue #${i}`, body: `Body for mock issue #${i}`, created_at: new Date().toISOString(), labels: [] });
+    }
+    return out;
   }
-  if (!config.GITHUB_TOKEN || config.DRY_RUN) {
-    // Mock: return a fake open issue for dry-run or no-token
-    mockIssueId++;
-    return [
-      {
-        number: mockIssueId,
-        title: "Mock Issue Title",
-        body: "Mock issue body for testing (DRY_RUN or missing token)",
-        created_at: new Date().toISOString(),
-        labels: [],
-      },
-    ];
-  }
-  const url = `https://api.github.com/repos/${config.GITHUB_REPO}/issues?state=open&since=${since}`;
+  const url = `https://api.github.com/repos/${config.GITHUB_REPO}/issues?state=open&per_page=50`;
   const resp = await fetch(url, {
     headers: {
       Authorization: `token ${config.GITHUB_TOKEN}`,
@@ -36,13 +19,15 @@ export async function getUnlabeledIssues(since) {
     },
   });
   const issues = await resp.json();
-  // Only process actual issues (not PRs), skip those already labeled
+  if (!Array.isArray(issues)) {
+    console.log("GitHub error: " + resp.status + " " + JSON.stringify(issues).slice(0, 150));
+    return [];
+  }
   return issues.filter((i) => !i.pull_request && !i.labels.length);
 }
 
 export async function labelIssue(number, label, token) {
-  if (!token || config.DRY_RUN) {
-    // Mock: log action instead of API call
+  if (!token || config.DRY_RUN || process.argv.includes("--mock")) {
     console.log(`[dry-run] Would label issue #${number} as '${label}'`);
     return true;
   }
