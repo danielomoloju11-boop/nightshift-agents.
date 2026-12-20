@@ -1,0 +1,978 @@
+◇ injected env (4) from .env
+[2026-12-20T08:25:45.506Z] === labeler cycle ===
+[2026-12-20T08:25:45.515Z] heartbeat: labeler alive
+[2026-12-20T08:25:46.900Z] found 2 issues, 2 new
+[2026-12-20T08:25:46.902Z] processing issue #8: "Please add export to CSV"
+[2026-12-20T08:25:46.904Z] processing issue #8: "Please add export to CSV"
+[2026-12-20T08:25:46.998Z]   step finished: input
+(node:20330) [OMEGA_WORKFLOW_TOOL_JOURNAL_ABSENT] Warning: tool calls re-run on resume: no durable tool journal. Set up a tool journal, or move effects after the last workflowInterrupt() call; see https://docs.futureagi.com/docs/omega/orchestration/workflows-execution#pause-inside-a-tool-step
+(Use `node --trace-warnings ...` to show where the warning was created)
+[2026-12-20T08:25:47.913Z] GitHub label feature on issue #8: ok
+[2026-12-20T08:25:48.474Z] issue #8 labeled and checkpoint saved
+[2026-12-20T08:25:48.475Z] processing issue #7: "Button is broken on iPad"
+[2026-12-20T08:25:48.476Z] processing issue #7: "Button is broken on iPad"
+[2026-12-20T08:25:48.482Z]   step finished: input
+[2026-12-20T08:25:49.690Z] GitHub label bug on issue #7: ok
+[2026-12-20T08:25:50.074Z] issue #7 labeled and checkpoint saved
+[2026-12-20T08:25:50.075Z] === labeler cycle complete ===
+[2026-12-20T08:25:50.076Z] === reporter cycle ===
+[2026-12-20T08:25:50.077Z] heartbeat: reporter alive
+[2026-12-20T08:25:50.107Z] found 1 new labeled issues since last report
+[2026-12-20T08:25:50.115Z]   step finished: input
+[2026-12-20T08:25:50.241Z] report generated for 1 issues, checkpoint saved
+[2026-12-20T08:25:50.241Z] === reporter cycle complete ===
+[2026-12-20T09:04:58.024Z] === labeler cycle ===
+[2026-12-20T09:04:58.124Z] heartbeat: labeler alive
+[2026-12-20T09:04:59.705Z] found 0 issues, 0 new
+[2026-12-20T09:04:59.712Z] === labeler cycle complete ===
+[2026-12-20T09:04:59.714Z] === reporter cycle ===
+[2026-12-20T09:04:59.727Z] heartbeat: reporter alive
+[2026-12-20T09:04:59.744Z] found 0 new labeled issues since last report
+[2026-12-20T09:04:59.745Z] no new labeled issues to report
+[2026-12-20T09:04:59.747Z] === reporter cycle complete ===
+[2026-12-20T10:11:05.244Z] === labeler cycle ===
+[2026-12-20T10:11:05.346Z] heartbeat: labeler alive
+[2026-12-20T10:11:07.438Z] found 0 issues, 0 new
+[2026-12-20T10:11:07.442Z] === labeler cycle complete ===
+[2026-12-20T10:11:07.443Z] === reporter cycle ===
+[2026-12-20T10:11:07.445Z] heartbeat: reporter alive
+[2026-12-20T10:11:07.453Z] found 0 new labeled issues since last report
+[2026-12-20T10:11:07.454Z] no new labeled issues to report
+[2026-12-20T10:11:07.455Z] === reporter cycle complete ===
+[2026-12-20T10:29:33.100Z] === labeler cycle ===
+[2026-12-20T10:29:33.182Z] heartbeat: labeler alive
+[2026-12-20T10:29:34.763Z] found 0 issues, 0 new
+[2026-12-20T10:29:34.765Z] === labeler cycle complete ===
+[2026-12-20T10:29:34.766Z] === reporter cycle ===
+[2026-12-20T10:29:34.768Z] heartbeat: reporter alive
+[2026-12-20T10:29:34.775Z] found 0 new labeled issues since last report
+[2026-12-20T10:29:34.775Z] no new labeled issues to report
+[2026-12-20T10:29:34.776Z] === reporter cycle complete ===
+[2026-12-20T10:44:54.409Z] === labeler cycle ===
+[2026-12-20T10:44:54.460Z] heartbeat: labeler alive
+[2026-12-20T10:44:56.217Z] found 0 issues, 0 new
+[2026-12-20T10:44:56.221Z] === labeler cycle complete ===
+[2026-12-20T10:44:56.222Z] === reporter cycle ===
+[2026-12-20T10:44:56.229Z] heartbeat: reporter alive
+[2026-12-20T10:44:56.254Z] found 0 new labeled issues since last report
+[2026-12-20T10:44:56.255Z] no new labeled issues to report
+[2026-12-20T10:44:56.255Z] === reporter cycle complete ===
+[2026-12-20T10:59:54.901Z] === labeler cycle ===
+[2026-12-20T10:59:54.956Z] heartbeat: labeler alive
+[2026-12-20T10:59:56.887Z] found 0 issues, 0 new
+[2026-12-20T10:59:56.888Z] === labeler cycle complete ===
+[2026-12-20T10:59:56.889Z] === reporter cycle ===
+[2026-12-20T10:59:56.891Z] heartbeat: reporter alive
+[2026-12-20T10:59:56.897Z] found 0 new labeled issues since last report
+[2026-12-20T10:59:56.898Z] no new labeled issues to report
+[2026-12-20T10:59:56.898Z] === reporter cycle complete ===
+[2026-12-20T11:14:55.021Z] === labeler cycle ===
+[2026-12-20T11:14:55.055Z] heartbeat: labeler alive
+[2026-12-20T11:14:56.306Z] found 0 issues, 0 new
+[2026-12-20T11:14:56.308Z] === labeler cycle complete ===
+[2026-12-20T11:14:56.310Z] === reporter cycle ===
+[2026-12-20T11:14:56.312Z] heartbeat: reporter alive
+[2026-12-20T11:14:56.334Z] found 0 new labeled issues since last report
+[2026-12-20T11:14:56.334Z] no new labeled issues to report
+[2026-12-20T11:14:56.335Z] === reporter cycle complete ===
+[2026-12-20T11:29:55.191Z] === labeler cycle ===
+[2026-12-20T11:29:55.229Z] heartbeat: labeler alive
+[2026-12-20T11:29:57.047Z] found 0 issues, 0 new
+[2026-12-20T11:29:57.048Z] === labeler cycle complete ===
+[2026-12-20T11:29:57.049Z] === reporter cycle ===
+[2026-12-20T11:29:57.051Z] heartbeat: reporter alive
+[2026-12-20T11:29:57.058Z] found 0 new labeled issues since last report
+[2026-12-20T11:29:57.058Z] no new labeled issues to report
+[2026-12-20T11:29:57.059Z] === reporter cycle complete ===
+[2026-12-20T11:44:55.292Z] === labeler cycle ===
+[2026-12-20T11:44:55.320Z] heartbeat: labeler alive
+[2026-12-20T11:44:56.994Z] found 0 issues, 0 new
+[2026-12-20T11:44:56.996Z] === labeler cycle complete ===
+[2026-12-20T11:44:56.997Z] === reporter cycle ===
+[2026-12-20T11:44:56.999Z] heartbeat: reporter alive
+[2026-12-20T11:44:57.034Z] found 0 new labeled issues since last report
+[2026-12-20T11:44:57.035Z] no new labeled issues to report
+[2026-12-20T11:44:57.036Z] === reporter cycle complete ===
+[2026-12-20T11:59:55.409Z] === labeler cycle ===
+[2026-12-20T11:59:55.425Z] heartbeat: labeler alive
+[2026-12-20T11:59:56.871Z] found 0 issues, 0 new
+[2026-12-20T11:59:56.872Z] === labeler cycle complete ===
+[2026-12-20T11:59:56.874Z] === reporter cycle ===
+[2026-12-20T11:59:56.875Z] heartbeat: reporter alive
+[2026-12-20T11:59:56.882Z] found 0 new labeled issues since last report
+[2026-12-20T11:59:56.883Z] no new labeled issues to report
+[2026-12-20T11:59:56.884Z] === reporter cycle complete ===
+[2026-12-20T12:14:55.585Z] === labeler cycle ===
+[2026-12-20T12:14:55.626Z] heartbeat: labeler alive
+[2026-12-20T12:14:57.394Z] found 0 issues, 0 new
+[2026-12-20T12:14:57.395Z] === labeler cycle complete ===
+[2026-12-20T12:14:57.395Z] === reporter cycle ===
+[2026-12-20T12:14:57.397Z] heartbeat: reporter alive
+[2026-12-20T12:14:57.424Z] found 0 new labeled issues since last report
+[2026-12-20T12:14:57.424Z] no new labeled issues to report
+[2026-12-20T12:14:57.425Z] === reporter cycle complete ===
+[2026-12-20T12:29:55.668Z] === labeler cycle ===
+[2026-12-20T12:29:55.712Z] heartbeat: labeler alive
+[2026-12-20T12:29:57.207Z] found 0 issues, 0 new
+[2026-12-20T12:29:57.209Z] === labeler cycle complete ===
+[2026-12-20T12:29:57.211Z] === reporter cycle ===
+[2026-12-20T12:29:57.215Z] heartbeat: reporter alive
+[2026-12-20T12:29:57.225Z] found 0 new labeled issues since last report
+[2026-12-20T12:29:57.226Z] no new labeled issues to report
+[2026-12-20T12:29:57.227Z] === reporter cycle complete ===
+[2026-12-20T12:44:55.778Z] === labeler cycle ===
+[2026-12-20T12:44:55.800Z] heartbeat: labeler alive
+[2026-12-20T12:44:57.195Z] found 0 issues, 0 new
+[2026-12-20T12:44:57.196Z] === labeler cycle complete ===
+[2026-12-20T12:44:57.197Z] === reporter cycle ===
+[2026-12-20T12:44:57.199Z] heartbeat: reporter alive
+[2026-12-20T12:44:57.245Z] found 0 new labeled issues since last report
+[2026-12-20T12:44:57.245Z] no new labeled issues to report
+[2026-12-20T12:44:57.246Z] === reporter cycle complete ===
+[2026-12-20T12:59:55.979Z] === labeler cycle ===
+[2026-12-20T12:59:56.034Z] heartbeat: labeler alive
+[2026-12-20T12:59:57.544Z] found 0 issues, 0 new
+[2026-12-20T12:59:57.545Z] === labeler cycle complete ===
+[2026-12-20T12:59:57.546Z] === reporter cycle ===
+[2026-12-20T12:59:57.553Z] heartbeat: reporter alive
+[2026-12-20T12:59:57.559Z] found 0 new labeled issues since last report
+[2026-12-20T12:59:57.560Z] no new labeled issues to report
+[2026-12-20T12:59:57.561Z] === reporter cycle complete ===
+[2026-12-20T13:14:56.043Z] === labeler cycle ===
+[2026-12-20T13:14:56.067Z] heartbeat: labeler alive
+node:internal/deps/undici/undici:16381
+      Error.captureStackTrace(err);
+            ^
+
+TypeError: fetch failed
+    at node:internal/deps/undici/undici:16381:13
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    at async getUnlabeledIssues (file:///root/nightshift/utils/github.mjs:14:16)
+    at async runLabelerStep (file:///root/nightshift/agents/labeler.mjs:104:18)
+    at async Timeout.runCycle [as _onTimeout] (file:///root/nightshift/utils/scheduler.mjs:8:5) {
+  [cause]: ConnectTimeoutError: Connect Timeout Error (attempted address: api.github.com:443, timeout: 10000ms)
+      at onConnectTimeout (node:internal/deps/undici/undici:1946:23)
+      at Immediate._onImmediate (node:internal/deps/undici/undici:1927:11)
+      at process.processImmediate (node:internal/timers:484:21)
+      at process.callbackTrampoline (node:internal/async_hooks:130:17) {
+    code: 'UND_ERR_CONNECT_TIMEOUT'
+  }
+}
+
+Node.js v22.22.1
+◇ injected env (4) from .env
+[2026-12-20T13:15:54.725Z] === labeler cycle ===
+[2026-12-20T13:15:54.729Z] heartbeat: labeler alive
+node:internal/deps/undici/undici:16381
+      Error.captureStackTrace(err);
+            ^
+
+TypeError: fetch failed
+    at node:internal/deps/undici/undici:16381:13
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    at async getUnlabeledIssues (file:///root/nightshift/utils/github.mjs:14:16)
+    at async runLabelerStep (file:///root/nightshift/agents/labeler.mjs:104:18)
+    at async runCycle (file:///root/nightshift/utils/scheduler.mjs:8:5)
+    at async scheduleMainWorkflow (file:///root/nightshift/utils/scheduler.mjs:11:3)
+    at async file:///root/nightshift/index.mjs:50:3 {
+  [cause]: ConnectTimeoutError: Connect Timeout Error (attempted address: api.github.com:443, timeout: 10000ms)
+      at onConnectTimeout (node:internal/deps/undici/undici:1946:23)
+      at Immediate._onImmediate (node:internal/deps/undici/undici:1927:11)
+      at process.processImmediate (node:internal/timers:484:21) {
+    code: 'UND_ERR_CONNECT_TIMEOUT'
+  }
+}
+
+Node.js v22.22.1
+◇ injected env (4) from .env
+[2026-12-20T13:16:50.221Z] === labeler cycle ===
+[2026-12-20T13:16:50.225Z] heartbeat: labeler alive
+node:internal/deps/undici/undici:16381
+      Error.captureStackTrace(err);
+            ^
+
+TypeError: fetch failed
+    at node:internal/deps/undici/undici:16381:13
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    at async getUnlabeledIssues (file:///root/nightshift/utils/github.mjs:14:16)
+    at async runLabelerStep (file:///root/nightshift/agents/labeler.mjs:104:18)
+    at async runCycle (file:///root/nightshift/utils/scheduler.mjs:8:5)
+    at async scheduleMainWorkflow (file:///root/nightshift/utils/scheduler.mjs:11:3)
+    at async file:///root/nightshift/index.mjs:50:3 {
+  [cause]: ConnectTimeoutError: Connect Timeout Error (attempted address: api.github.com:443, timeout: 10000ms)
+      at onConnectTimeout (node:internal/deps/undici/undici:1946:23)
+      at Immediate._onImmediate (node:internal/deps/undici/undici:1927:11)
+      at process.processImmediate (node:internal/timers:484:21) {
+    code: 'UND_ERR_CONNECT_TIMEOUT'
+  }
+}
+
+Node.js v22.22.1
+◇ injected env (4) from .env
+[2026-12-20T13:17:45.354Z] === labeler cycle ===
+[2026-12-20T13:17:45.357Z] heartbeat: labeler alive
+node:internal/deps/undici/undici:16381
+      Error.captureStackTrace(err);
+            ^
+
+TypeError: fetch failed
+    at node:internal/deps/undici/undici:16381:13
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    at async getUnlabeledIssues (file:///root/nightshift/utils/github.mjs:14:16)
+    at async runLabelerStep (file:///root/nightshift/agents/labeler.mjs:104:18)
+    at async runCycle (file:///root/nightshift/utils/scheduler.mjs:8:5)
+    at async scheduleMainWorkflow (file:///root/nightshift/utils/scheduler.mjs:11:3)
+    at async file:///root/nightshift/index.mjs:50:3 {
+  [cause]: ConnectTimeoutError: Connect Timeout Error (attempted address: api.github.com:443, timeout: 10000ms)
+      at onConnectTimeout (node:internal/deps/undici/undici:1946:23)
+      at Immediate._onImmediate (node:internal/deps/undici/undici:1927:11)
+      at process.processImmediate (node:internal/timers:484:21) {
+    code: 'UND_ERR_CONNECT_TIMEOUT'
+  }
+}
+
+Node.js v22.22.1
+◇ injected env (4) from .env
+[2026-12-20T13:18:40.525Z] === labeler cycle ===
+[2026-12-20T13:18:40.529Z] heartbeat: labeler alive
+node:internal/deps/undici/undici:16381
+      Error.captureStackTrace(err);
+            ^
+
+TypeError: fetch failed
+    at node:internal/deps/undici/undici:16381:13
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    at async getUnlabeledIssues (file:///root/nightshift/utils/github.mjs:14:16)
+    at async runLabelerStep (file:///root/nightshift/agents/labeler.mjs:104:18)
+    at async runCycle (file:///root/nightshift/utils/scheduler.mjs:8:5)
+    at async scheduleMainWorkflow (file:///root/nightshift/utils/scheduler.mjs:11:3)
+    at async file:///root/nightshift/index.mjs:50:3 {
+  [cause]: ConnectTimeoutError: Connect Timeout Error (attempted address: api.github.com:443, timeout: 10000ms)
+      at onConnectTimeout (node:internal/deps/undici/undici:1946:23)
+      at Immediate._onImmediate (node:internal/deps/undici/undici:1927:11)
+      at process.processImmediate (node:internal/timers:484:21) {
+    code: 'UND_ERR_CONNECT_TIMEOUT'
+  }
+}
+
+Node.js v22.22.1
+◇ injected env (4) from .env
+[2026-12-20T13:19:35.729Z] === labeler cycle ===
+[2026-12-20T13:19:35.732Z] heartbeat: labeler alive
+node:internal/deps/undici/undici:16381
+      Error.captureStackTrace(err);
+            ^
+
+TypeError: fetch failed
+    at node:internal/deps/undici/undici:16381:13
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    at async getUnlabeledIssues (file:///root/nightshift/utils/github.mjs:14:16)
+    at async runLabelerStep (file:///root/nightshift/agents/labeler.mjs:104:18)
+    at async runCycle (file:///root/nightshift/utils/scheduler.mjs:8:5)
+    at async scheduleMainWorkflow (file:///root/nightshift/utils/scheduler.mjs:11:3)
+    at async file:///root/nightshift/index.mjs:50:3 {
+  [cause]: ConnectTimeoutError: Connect Timeout Error (attempted address: api.github.com:443, timeout: 10000ms)
+      at onConnectTimeout (node:internal/deps/undici/undici:1946:23)
+      at Immediate._onImmediate (node:internal/deps/undici/undici:1927:11)
+      at process.processImmediate (node:internal/timers:484:21) {
+    code: 'UND_ERR_CONNECT_TIMEOUT'
+  }
+}
+
+Node.js v22.22.1
+◇ injected env (4) from .env
+[2026-12-20T13:20:31.042Z] === labeler cycle ===
+[2026-12-20T13:20:31.047Z] heartbeat: labeler alive
+node:internal/deps/undici/undici:16381
+      Error.captureStackTrace(err);
+            ^
+
+TypeError: fetch failed
+    at node:internal/deps/undici/undici:16381:13
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    at async getUnlabeledIssues (file:///root/nightshift/utils/github.mjs:14:16)
+    at async runLabelerStep (file:///root/nightshift/agents/labeler.mjs:104:18)
+    at async runCycle (file:///root/nightshift/utils/scheduler.mjs:8:5)
+    at async scheduleMainWorkflow (file:///root/nightshift/utils/scheduler.mjs:11:3)
+    at async file:///root/nightshift/index.mjs:50:3 {
+  [cause]: ConnectTimeoutError: Connect Timeout Error (attempted address: api.github.com:443, timeout: 10000ms)
+      at onConnectTimeout (node:internal/deps/undici/undici:1946:23)
+      at Immediate._onImmediate (node:internal/deps/undici/undici:1927:11)
+      at process.processImmediate (node:internal/timers:484:21) {
+    code: 'UND_ERR_CONNECT_TIMEOUT'
+  }
+}
+
+Node.js v22.22.1
+◇ injected env (4) from .env
+[2026-12-20T13:21:27.212Z] === labeler cycle ===
+[2026-12-20T13:21:27.217Z] heartbeat: labeler alive
+node:internal/deps/undici/undici:16381
+      Error.captureStackTrace(err);
+            ^
+
+TypeError: fetch failed
+    at node:internal/deps/undici/undici:16381:13
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    at async getUnlabeledIssues (file:///root/nightshift/utils/github.mjs:14:16)
+    at async runLabelerStep (file:///root/nightshift/agents/labeler.mjs:104:18)
+    at async runCycle (file:///root/nightshift/utils/scheduler.mjs:8:5)
+    at async scheduleMainWorkflow (file:///root/nightshift/utils/scheduler.mjs:11:3)
+    at async file:///root/nightshift/index.mjs:50:3 {
+  [cause]: ConnectTimeoutError: Connect Timeout Error (attempted address: api.github.com:443, timeout: 10000ms)
+      at onConnectTimeout (node:internal/deps/undici/undici:1946:23)
+      at Immediate._onImmediate (node:internal/deps/undici/undici:1927:11)
+      at process.processImmediate (node:internal/timers:484:21) {
+    code: 'UND_ERR_CONNECT_TIMEOUT'
+  }
+}
+
+Node.js v22.22.1
+◇ injected env (4) from .env
+[2026-12-20T13:22:23.166Z] === labeler cycle ===
+[2026-12-20T13:22:23.171Z] heartbeat: labeler alive
+node:internal/deps/undici/undici:16381
+      Error.captureStackTrace(err);
+            ^
+
+TypeError: fetch failed
+    at node:internal/deps/undici/undici:16381:13
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    at async getUnlabeledIssues (file:///root/nightshift/utils/github.mjs:14:16)
+    at async runLabelerStep (file:///root/nightshift/agents/labeler.mjs:104:18)
+    at async runCycle (file:///root/nightshift/utils/scheduler.mjs:8:5)
+    at async scheduleMainWorkflow (file:///root/nightshift/utils/scheduler.mjs:11:3)
+    at async file:///root/nightshift/index.mjs:50:3 {
+  [cause]: ConnectTimeoutError: Connect Timeout Error (attempted address: api.github.com:443, timeout: 10000ms)
+      at onConnectTimeout (node:internal/deps/undici/undici:1946:23)
+      at Immediate._onImmediate (node:internal/deps/undici/undici:1927:11)
+      at process.processImmediate (node:internal/timers:484:21) {
+    code: 'UND_ERR_CONNECT_TIMEOUT'
+  }
+}
+
+Node.js v22.22.1
+◇ injected env (4) from .env
+[2026-12-20T13:23:18.622Z] === labeler cycle ===
+[2026-12-20T13:23:18.634Z] heartbeat: labeler alive
+node:internal/deps/undici/undici:16381
+      Error.captureStackTrace(err);
+            ^
+
+TypeError: fetch failed
+    at node:internal/deps/undici/undici:16381:13
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    at async getUnlabeledIssues (file:///root/nightshift/utils/github.mjs:14:16)
+    at async runLabelerStep (file:///root/nightshift/agents/labeler.mjs:104:18)
+    at async runCycle (file:///root/nightshift/utils/scheduler.mjs:8:5)
+    at async scheduleMainWorkflow (file:///root/nightshift/utils/scheduler.mjs:11:3)
+    at async file:///root/nightshift/index.mjs:50:3 {
+  [cause]: ConnectTimeoutError: Connect Timeout Error (attempted address: api.github.com:443, timeout: 10000ms)
+      at onConnectTimeout (node:internal/deps/undici/undici:1946:23)
+      at Immediate._onImmediate (node:internal/deps/undici/undici:1927:11)
+      at process.processImmediate (node:internal/timers:484:21) {
+    code: 'UND_ERR_CONNECT_TIMEOUT'
+  }
+}
+
+Node.js v22.22.1
+◇ injected env (4) from .env
+[2026-12-20T13:24:13.884Z] === labeler cycle ===
+[2026-12-20T13:24:13.890Z] heartbeat: labeler alive
+node:internal/deps/undici/undici:16381
+      Error.captureStackTrace(err);
+            ^
+
+TypeError: fetch failed
+    at node:internal/deps/undici/undici:16381:13
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    at async getUnlabeledIssues (file:///root/nightshift/utils/github.mjs:14:16)
+    at async runLabelerStep (file:///root/nightshift/agents/labeler.mjs:104:18)
+    at async runCycle (file:///root/nightshift/utils/scheduler.mjs:8:5)
+    at async scheduleMainWorkflow (file:///root/nightshift/utils/scheduler.mjs:11:3)
+    at async file:///root/nightshift/index.mjs:50:3 {
+  [cause]: ConnectTimeoutError: Connect Timeout Error (attempted address: api.github.com:443, timeout: 10000ms)
+      at onConnectTimeout (node:internal/deps/undici/undici:1946:23)
+      at Immediate._onImmediate (node:internal/deps/undici/undici:1927:11)
+      at process.processImmediate (node:internal/timers:484:21) {
+    code: 'UND_ERR_CONNECT_TIMEOUT'
+  }
+}
+
+Node.js v22.22.1
+◇ injected env (4) from .env
+[2026-12-20T13:25:09.265Z] === labeler cycle ===
+[2026-12-20T13:25:09.274Z] heartbeat: labeler alive
+node:internal/deps/undici/undici:16381
+      Error.captureStackTrace(err);
+            ^
+
+TypeError: fetch failed
+    at node:internal/deps/undici/undici:16381:13
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    at async getUnlabeledIssues (file:///root/nightshift/utils/github.mjs:14:16)
+    at async runLabelerStep (file:///root/nightshift/agents/labeler.mjs:104:18)
+    at async runCycle (file:///root/nightshift/utils/scheduler.mjs:8:5)
+    at async scheduleMainWorkflow (file:///root/nightshift/utils/scheduler.mjs:11:3)
+    at async file:///root/nightshift/index.mjs:50:3 {
+  [cause]: ConnectTimeoutError: Connect Timeout Error (attempted address: api.github.com:443, timeout: 10000ms)
+      at onConnectTimeout (node:internal/deps/undici/undici:1946:23)
+      at Immediate._onImmediate (node:internal/deps/undici/undici:1927:11)
+      at process.processImmediate (node:internal/timers:484:21) {
+    code: 'UND_ERR_CONNECT_TIMEOUT'
+  }
+}
+
+Node.js v22.22.1
+◇ injected env (4) from .env
+[2026-12-20T13:26:04.599Z] === labeler cycle ===
+[2026-12-20T13:26:04.604Z] heartbeat: labeler alive
+node:internal/deps/undici/undici:16381
+      Error.captureStackTrace(err);
+            ^
+
+TypeError: fetch failed
+    at node:internal/deps/undici/undici:16381:13
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    at async getUnlabeledIssues (file:///root/nightshift/utils/github.mjs:14:16)
+    at async runLabelerStep (file:///root/nightshift/agents/labeler.mjs:104:18)
+    at async runCycle (file:///root/nightshift/utils/scheduler.mjs:8:5)
+    at async scheduleMainWorkflow (file:///root/nightshift/utils/scheduler.mjs:11:3)
+    at async file:///root/nightshift/index.mjs:50:3 {
+  [cause]: ConnectTimeoutError: Connect Timeout Error (attempted address: api.github.com:443, timeout: 10000ms)
+      at onConnectTimeout (node:internal/deps/undici/undici:1946:23)
+      at Immediate._onImmediate (node:internal/deps/undici/undici:1927:11)
+      at process.processImmediate (node:internal/timers:484:21) {
+    code: 'UND_ERR_CONNECT_TIMEOUT'
+  }
+}
+
+Node.js v22.22.1
+◇ injected env (4) from .env
+[2026-12-20T13:27:00.106Z] === labeler cycle ===
+[2026-12-20T13:27:00.109Z] heartbeat: labeler alive
+node:internal/deps/undici/undici:16381
+      Error.captureStackTrace(err);
+            ^
+
+TypeError: fetch failed
+    at node:internal/deps/undici/undici:16381:13
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    at async getUnlabeledIssues (file:///root/nightshift/utils/github.mjs:14:16)
+    at async runLabelerStep (file:///root/nightshift/agents/labeler.mjs:104:18)
+    at async runCycle (file:///root/nightshift/utils/scheduler.mjs:8:5)
+    at async scheduleMainWorkflow (file:///root/nightshift/utils/scheduler.mjs:11:3)
+    at async file:///root/nightshift/index.mjs:50:3 {
+  [cause]: ConnectTimeoutError: Connect Timeout Error (attempted address: api.github.com:443, timeout: 10000ms)
+      at onConnectTimeout (node:internal/deps/undici/undici:1946:23)
+      at Immediate._onImmediate (node:internal/deps/undici/undici:1927:11)
+      at process.processImmediate (node:internal/timers:484:21) {
+    code: 'UND_ERR_CONNECT_TIMEOUT'
+  }
+}
+
+Node.js v22.22.1
+◇ injected env (4) from .env
+[2026-12-20T13:27:56.678Z] === labeler cycle ===
+[2026-12-20T13:27:56.682Z] heartbeat: labeler alive
+node:internal/deps/undici/undici:16381
+      Error.captureStackTrace(err);
+            ^
+
+TypeError: fetch failed
+    at node:internal/deps/undici/undici:16381:13
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    at async getUnlabeledIssues (file:///root/nightshift/utils/github.mjs:14:16)
+    at async runLabelerStep (file:///root/nightshift/agents/labeler.mjs:104:18)
+    at async runCycle (file:///root/nightshift/utils/scheduler.mjs:8:5)
+    at async scheduleMainWorkflow (file:///root/nightshift/utils/scheduler.mjs:11:3)
+    at async file:///root/nightshift/index.mjs:50:3 {
+  [cause]: ConnectTimeoutError: Connect Timeout Error (attempted address: api.github.com:443, timeout: 10000ms)
+      at onConnectTimeout (node:internal/deps/undici/undici:1946:23)
+      at Immediate._onImmediate (node:internal/deps/undici/undici:1927:11)
+      at process.processImmediate (node:internal/timers:484:21) {
+    code: 'UND_ERR_CONNECT_TIMEOUT'
+  }
+}
+
+Node.js v22.22.1
+◇ injected env (4) from .env
+[2026-12-20T13:28:51.998Z] === labeler cycle ===
+[2026-12-20T13:28:52.003Z] heartbeat: labeler alive
+node:internal/deps/undici/undici:16381
+      Error.captureStackTrace(err);
+            ^
+
+TypeError: fetch failed
+    at node:internal/deps/undici/undici:16381:13
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    at async getUnlabeledIssues (file:///root/nightshift/utils/github.mjs:14:16)
+    at async runLabelerStep (file:///root/nightshift/agents/labeler.mjs:104:18)
+    at async runCycle (file:///root/nightshift/utils/scheduler.mjs:8:5)
+    at async scheduleMainWorkflow (file:///root/nightshift/utils/scheduler.mjs:11:3)
+    at async file:///root/nightshift/index.mjs:50:3 {
+  [cause]: ConnectTimeoutError: Connect Timeout Error (attempted address: api.github.com:443, timeout: 10000ms)
+      at onConnectTimeout (node:internal/deps/undici/undici:1946:23)
+      at Immediate._onImmediate (node:internal/deps/undici/undici:1927:11)
+      at process.processImmediate (node:internal/timers:484:21) {
+    code: 'UND_ERR_CONNECT_TIMEOUT'
+  }
+}
+
+Node.js v22.22.1
+◇ injected env (4) from .env
+[2026-12-20T13:29:47.241Z] === labeler cycle ===
+[2026-12-20T13:29:47.245Z] heartbeat: labeler alive
+node:internal/deps/undici/undici:16381
+      Error.captureStackTrace(err);
+            ^
+
+TypeError: fetch failed
+    at node:internal/deps/undici/undici:16381:13
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    at async getUnlabeledIssues (file:///root/nightshift/utils/github.mjs:14:16)
+    at async runLabelerStep (file:///root/nightshift/agents/labeler.mjs:104:18)
+    at async runCycle (file:///root/nightshift/utils/scheduler.mjs:8:5)
+    at async scheduleMainWorkflow (file:///root/nightshift/utils/scheduler.mjs:11:3)
+    at async file:///root/nightshift/index.mjs:50:3 {
+  [cause]: ConnectTimeoutError: Connect Timeout Error (attempted address: api.github.com:443, timeout: 10000ms)
+      at onConnectTimeout (node:internal/deps/undici/undici:1946:23)
+      at Immediate._onImmediate (node:internal/deps/undici/undici:1927:11)
+      at process.processImmediate (node:internal/timers:484:21) {
+    code: 'UND_ERR_CONNECT_TIMEOUT'
+  }
+}
+
+Node.js v22.22.1
+◇ injected env (4) from .env
+[2026-12-20T13:30:42.651Z] === labeler cycle ===
+[2026-12-20T13:30:42.654Z] heartbeat: labeler alive
+node:internal/deps/undici/undici:16381
+      Error.captureStackTrace(err);
+            ^
+
+TypeError: fetch failed
+    at node:internal/deps/undici/undici:16381:13
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    at async getUnlabeledIssues (file:///root/nightshift/utils/github.mjs:14:16)
+    at async runLabelerStep (file:///root/nightshift/agents/labeler.mjs:104:18)
+    at async runCycle (file:///root/nightshift/utils/scheduler.mjs:8:5)
+    at async scheduleMainWorkflow (file:///root/nightshift/utils/scheduler.mjs:11:3)
+    at async file:///root/nightshift/index.mjs:50:3 {
+  [cause]: ConnectTimeoutError: Connect Timeout Error (attempted address: api.github.com:443, timeout: 10000ms)
+      at onConnectTimeout (node:internal/deps/undici/undici:1946:23)
+      at Immediate._onImmediate (node:internal/deps/undici/undici:1927:11)
+      at process.processImmediate (node:internal/timers:484:21) {
+    code: 'UND_ERR_CONNECT_TIMEOUT'
+  }
+}
+
+Node.js v22.22.1
+◇ injected env (4) from .env
+[2026-12-20T13:31:38.063Z] === labeler cycle ===
+[2026-12-20T13:31:38.074Z] heartbeat: labeler alive
+node:internal/deps/undici/undici:16381
+      Error.captureStackTrace(err);
+            ^
+
+TypeError: fetch failed
+    at node:internal/deps/undici/undici:16381:13
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    at async getUnlabeledIssues (file:///root/nightshift/utils/github.mjs:14:16)
+    at async runLabelerStep (file:///root/nightshift/agents/labeler.mjs:104:18)
+    at async runCycle (file:///root/nightshift/utils/scheduler.mjs:8:5)
+    at async scheduleMainWorkflow (file:///root/nightshift/utils/scheduler.mjs:11:3)
+    at async file:///root/nightshift/index.mjs:50:3 {
+  [cause]: ConnectTimeoutError: Connect Timeout Error (attempted address: api.github.com:443, timeout: 10000ms)
+      at onConnectTimeout (node:internal/deps/undici/undici:1946:23)
+      at Immediate._onImmediate (node:internal/deps/undici/undici:1927:11)
+      at process.processImmediate (node:internal/timers:484:21) {
+    code: 'UND_ERR_CONNECT_TIMEOUT'
+  }
+}
+
+Node.js v22.22.1
+◇ injected env (4) from .env
+[2026-12-20T13:32:35.101Z] === labeler cycle ===
+[2026-12-20T13:32:35.103Z] heartbeat: labeler alive
+node:internal/deps/undici/undici:16381
+      Error.captureStackTrace(err);
+            ^
+
+TypeError: fetch failed
+    at node:internal/deps/undici/undici:16381:13
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    at async getUnlabeledIssues (file:///root/nightshift/utils/github.mjs:14:16)
+    at async runLabelerStep (file:///root/nightshift/agents/labeler.mjs:104:18)
+    at async runCycle (file:///root/nightshift/utils/scheduler.mjs:8:5)
+    at async scheduleMainWorkflow (file:///root/nightshift/utils/scheduler.mjs:11:3)
+    at async file:///root/nightshift/index.mjs:50:3 {
+  [cause]: ConnectTimeoutError: Connect Timeout Error (attempted address: api.github.com:443, timeout: 10000ms)
+      at onConnectTimeout (node:internal/deps/undici/undici:1946:23)
+      at Immediate._onImmediate (node:internal/deps/undici/undici:1927:11)
+      at process.processImmediate (node:internal/timers:484:21) {
+    code: 'UND_ERR_CONNECT_TIMEOUT'
+  }
+}
+
+Node.js v22.22.1
+◇ injected env (4) from .env
+[2026-12-20T13:33:31.119Z] === labeler cycle ===
+[2026-12-20T13:33:31.125Z] heartbeat: labeler alive
+node:internal/deps/undici/undici:16381
+      Error.captureStackTrace(err);
+            ^
+
+TypeError: fetch failed
+    at node:internal/deps/undici/undici:16381:13
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    at async getUnlabeledIssues (file:///root/nightshift/utils/github.mjs:14:16)
+    at async runLabelerStep (file:///root/nightshift/agents/labeler.mjs:104:18)
+    at async runCycle (file:///root/nightshift/utils/scheduler.mjs:8:5)
+    at async scheduleMainWorkflow (file:///root/nightshift/utils/scheduler.mjs:11:3)
+    at async file:///root/nightshift/index.mjs:50:3 {
+  [cause]: ConnectTimeoutError: Connect Timeout Error (attempted address: api.github.com:443, timeout: 10000ms)
+      at onConnectTimeout (node:internal/deps/undici/undici:1946:23)
+      at Immediate._onImmediate (node:internal/deps/undici/undici:1927:11)
+      at process.processImmediate (node:internal/timers:484:21) {
+    code: 'UND_ERR_CONNECT_TIMEOUT'
+  }
+}
+
+Node.js v22.22.1
+◇ injected env (4) from .env
+[2026-12-20T13:34:26.807Z] === labeler cycle ===
+[2026-12-20T13:34:26.811Z] heartbeat: labeler alive
+node:internal/deps/undici/undici:16381
+      Error.captureStackTrace(err);
+            ^
+
+TypeError: fetch failed
+    at node:internal/deps/undici/undici:16381:13
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    at async getUnlabeledIssues (file:///root/nightshift/utils/github.mjs:14:16)
+    at async runLabelerStep (file:///root/nightshift/agents/labeler.mjs:104:18)
+    at async runCycle (file:///root/nightshift/utils/scheduler.mjs:8:5)
+    at async scheduleMainWorkflow (file:///root/nightshift/utils/scheduler.mjs:11:3)
+    at async file:///root/nightshift/index.mjs:50:3 {
+  [cause]: ConnectTimeoutError: Connect Timeout Error (attempted address: api.github.com:443, timeout: 10000ms)
+      at onConnectTimeout (node:internal/deps/undici/undici:1946:23)
+      at Immediate._onImmediate (node:internal/deps/undici/undici:1927:11)
+      at process.processImmediate (node:internal/timers:484:21) {
+    code: 'UND_ERR_CONNECT_TIMEOUT'
+  }
+}
+
+Node.js v22.22.1
+◇ injected env (4) from .env
+[2026-12-20T13:35:21.929Z] === labeler cycle ===
+[2026-12-20T13:35:21.931Z] heartbeat: labeler alive
+node:internal/deps/undici/undici:16381
+      Error.captureStackTrace(err);
+            ^
+
+TypeError: fetch failed
+    at node:internal/deps/undici/undici:16381:13
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    at async getUnlabeledIssues (file:///root/nightshift/utils/github.mjs:14:16)
+    at async runLabelerStep (file:///root/nightshift/agents/labeler.mjs:104:18)
+    at async runCycle (file:///root/nightshift/utils/scheduler.mjs:8:5)
+    at async scheduleMainWorkflow (file:///root/nightshift/utils/scheduler.mjs:11:3)
+    at async file:///root/nightshift/index.mjs:50:3 {
+  [cause]: ConnectTimeoutError: Connect Timeout Error (attempted address: api.github.com:443, timeout: 10000ms)
+      at onConnectTimeout (node:internal/deps/undici/undici:1946:23)
+      at Immediate._onImmediate (node:internal/deps/undici/undici:1927:11)
+      at process.processImmediate (node:internal/timers:484:21) {
+    code: 'UND_ERR_CONNECT_TIMEOUT'
+  }
+}
+
+Node.js v22.22.1
+◇ injected env (4) from .env
+[2026-12-20T13:36:17.138Z] === labeler cycle ===
+[2026-12-20T13:36:17.142Z] heartbeat: labeler alive
+node:internal/deps/undici/undici:16381
+      Error.captureStackTrace(err);
+            ^
+
+TypeError: fetch failed
+    at node:internal/deps/undici/undici:16381:13
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    at async getUnlabeledIssues (file:///root/nightshift/utils/github.mjs:14:16)
+    at async runLabelerStep (file:///root/nightshift/agents/labeler.mjs:104:18)
+    at async runCycle (file:///root/nightshift/utils/scheduler.mjs:8:5)
+    at async scheduleMainWorkflow (file:///root/nightshift/utils/scheduler.mjs:11:3)
+    at async file:///root/nightshift/index.mjs:50:3 {
+  [cause]: ConnectTimeoutError: Connect Timeout Error (attempted address: api.github.com:443, timeout: 10000ms)
+      at onConnectTimeout (node:internal/deps/undici/undici:1946:23)
+      at Immediate._onImmediate (node:internal/deps/undici/undici:1927:11)
+      at process.processImmediate (node:internal/timers:484:21) {
+    code: 'UND_ERR_CONNECT_TIMEOUT'
+  }
+}
+
+Node.js v22.22.1
+◇ injected env (4) from .env
+[2026-12-20T13:37:14.151Z] === labeler cycle ===
+[2026-12-20T13:37:14.159Z] heartbeat: labeler alive
+node:internal/deps/undici/undici:16381
+      Error.captureStackTrace(err);
+            ^
+
+TypeError: fetch failed
+    at node:internal/deps/undici/undici:16381:13
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    at async getUnlabeledIssues (file:///root/nightshift/utils/github.mjs:14:16)
+    at async runLabelerStep (file:///root/nightshift/agents/labeler.mjs:104:18)
+    at async runCycle (file:///root/nightshift/utils/scheduler.mjs:8:5)
+    at async scheduleMainWorkflow (file:///root/nightshift/utils/scheduler.mjs:11:3)
+    at async file:///root/nightshift/index.mjs:50:3 {
+  [cause]: ConnectTimeoutError: Connect Timeout Error (attempted address: api.github.com:443, timeout: 10000ms)
+      at onConnectTimeout (node:internal/deps/undici/undici:1946:23)
+      at Immediate._onImmediate (node:internal/deps/undici/undici:1927:11)
+      at process.processImmediate (node:internal/timers:484:21) {
+    code: 'UND_ERR_CONNECT_TIMEOUT'
+  }
+}
+
+Node.js v22.22.1
+◇ injected env (4) from .env
+[2026-12-20T13:38:10.275Z] === labeler cycle ===
+[2026-12-20T13:38:10.280Z] heartbeat: labeler alive
+node:internal/deps/undici/undici:16381
+      Error.captureStackTrace(err);
+            ^
+
+TypeError: fetch failed
+    at node:internal/deps/undici/undici:16381:13
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    at async getUnlabeledIssues (file:///root/nightshift/utils/github.mjs:14:16)
+    at async runLabelerStep (file:///root/nightshift/agents/labeler.mjs:104:18)
+    at async runCycle (file:///root/nightshift/utils/scheduler.mjs:8:5)
+    at async scheduleMainWorkflow (file:///root/nightshift/utils/scheduler.mjs:11:3)
+    at async file:///root/nightshift/index.mjs:50:3 {
+  [cause]: ConnectTimeoutError: Connect Timeout Error (attempted address: api.github.com:443, timeout: 10000ms)
+      at onConnectTimeout (node:internal/deps/undici/undici:1946:23)
+      at Immediate._onImmediate (node:internal/deps/undici/undici:1927:11)
+      at process.processImmediate (node:internal/timers:484:21) {
+    code: 'UND_ERR_CONNECT_TIMEOUT'
+  }
+}
+
+Node.js v22.22.1
+◇ injected env (4) from .env
+[2026-12-20T13:39:05.529Z] === labeler cycle ===
+[2026-12-20T13:39:05.532Z] heartbeat: labeler alive
+node:internal/deps/undici/undici:16381
+      Error.captureStackTrace(err);
+            ^
+
+TypeError: fetch failed
+    at node:internal/deps/undici/undici:16381:13
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    at async getUnlabeledIssues (file:///root/nightshift/utils/github.mjs:14:16)
+    at async runLabelerStep (file:///root/nightshift/agents/labeler.mjs:104:18)
+    at async runCycle (file:///root/nightshift/utils/scheduler.mjs:8:5)
+    at async scheduleMainWorkflow (file:///root/nightshift/utils/scheduler.mjs:11:3)
+    at async file:///root/nightshift/index.mjs:50:3 {
+  [cause]: ConnectTimeoutError: Connect Timeout Error (attempted address: api.github.com:443, timeout: 10000ms)
+      at onConnectTimeout (node:internal/deps/undici/undici:1946:23)
+      at Immediate._onImmediate (node:internal/deps/undici/undici:1927:11)
+      at process.processImmediate (node:internal/timers:484:21) {
+    code: 'UND_ERR_CONNECT_TIMEOUT'
+  }
+}
+
+Node.js v22.22.1
+◇ injected env (4) from .env
+[2026-12-20T13:40:00.569Z] === labeler cycle ===
+[2026-12-20T13:40:00.574Z] heartbeat: labeler alive
+node:internal/deps/undici/undici:16381
+      Error.captureStackTrace(err);
+            ^
+
+TypeError: fetch failed
+    at node:internal/deps/undici/undici:16381:13
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    at async getUnlabeledIssues (file:///root/nightshift/utils/github.mjs:14:16)
+    at async runLabelerStep (file:///root/nightshift/agents/labeler.mjs:104:18)
+    at async runCycle (file:///root/nightshift/utils/scheduler.mjs:8:5)
+    at async scheduleMainWorkflow (file:///root/nightshift/utils/scheduler.mjs:11:3)
+    at async file:///root/nightshift/index.mjs:50:3 {
+  [cause]: ConnectTimeoutError: Connect Timeout Error (attempted address: api.github.com:443, timeout: 10000ms)
+      at onConnectTimeout (node:internal/deps/undici/undici:1946:23)
+      at Immediate._onImmediate (node:internal/deps/undici/undici:1927:11)
+      at process.processImmediate (node:internal/timers:484:21) {
+    code: 'UND_ERR_CONNECT_TIMEOUT'
+  }
+}
+
+Node.js v22.22.1
+◇ injected env (4) from .env
+[2026-12-20T13:40:55.780Z] === labeler cycle ===
+[2026-12-20T13:40:55.783Z] heartbeat: labeler alive
+node:internal/deps/undici/undici:16381
+      Error.captureStackTrace(err);
+            ^
+
+TypeError: fetch failed
+    at node:internal/deps/undici/undici:16381:13
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    at async getUnlabeledIssues (file:///root/nightshift/utils/github.mjs:14:16)
+    at async runLabelerStep (file:///root/nightshift/agents/labeler.mjs:104:18)
+    at async runCycle (file:///root/nightshift/utils/scheduler.mjs:8:5)
+    at async scheduleMainWorkflow (file:///root/nightshift/utils/scheduler.mjs:11:3)
+    at async file:///root/nightshift/index.mjs:50:3 {
+  [cause]: ConnectTimeoutError: Connect Timeout Error (attempted address: api.github.com:443, timeout: 10000ms)
+      at onConnectTimeout (node:internal/deps/undici/undici:1946:23)
+      at Immediate._onImmediate (node:internal/deps/undici/undici:1927:11)
+      at process.processImmediate (node:internal/timers:484:21) {
+    code: 'UND_ERR_CONNECT_TIMEOUT'
+  }
+}
+
+Node.js v22.22.1
+◇ injected env (4) from .env
+[2026-12-20T13:41:50.921Z] === labeler cycle ===
+[2026-12-20T13:41:50.926Z] heartbeat: labeler alive
+node:internal/deps/undici/undici:16381
+      Error.captureStackTrace(err);
+            ^
+
+TypeError: fetch failed
+    at node:internal/deps/undici/undici:16381:13
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    at async getUnlabeledIssues (file:///root/nightshift/utils/github.mjs:14:16)
+    at async runLabelerStep (file:///root/nightshift/agents/labeler.mjs:104:18)
+    at async runCycle (file:///root/nightshift/utils/scheduler.mjs:8:5)
+    at async scheduleMainWorkflow (file:///root/nightshift/utils/scheduler.mjs:11:3)
+    at async file:///root/nightshift/index.mjs:50:3 {
+  [cause]: ConnectTimeoutError: Connect Timeout Error (attempted address: api.github.com:443, timeout: 10000ms)
+      at onConnectTimeout (node:internal/deps/undici/undici:1946:23)
+      at Immediate._onImmediate (node:internal/deps/undici/undici:1927:11)
+      at process.processImmediate (node:internal/timers:484:21) {
+    code: 'UND_ERR_CONNECT_TIMEOUT'
+  }
+}
+
+Node.js v22.22.1
+◇ injected env (4) from .env
+[2026-12-20T13:42:45.951Z] === labeler cycle ===
+[2026-12-20T13:42:45.955Z] heartbeat: labeler alive
+node:internal/deps/undici/undici:16381
+      Error.captureStackTrace(err);
+            ^
+
+TypeError: fetch failed
+    at node:internal/deps/undici/undici:16381:13
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    at async getUnlabeledIssues (file:///root/nightshift/utils/github.mjs:14:16)
+    at async runLabelerStep (file:///root/nightshift/agents/labeler.mjs:104:18)
+    at async runCycle (file:///root/nightshift/utils/scheduler.mjs:8:5)
+    at async scheduleMainWorkflow (file:///root/nightshift/utils/scheduler.mjs:11:3)
+    at async file:///root/nightshift/index.mjs:50:3 {
+  [cause]: ConnectTimeoutError: Connect Timeout Error (attempted address: api.github.com:443, timeout: 10000ms)
+      at onConnectTimeout (node:internal/deps/undici/undici:1946:23)
+      at Immediate._onImmediate (node:internal/deps/undici/undici:1927:11)
+      at process.processImmediate (node:internal/timers:484:21) {
+    code: 'UND_ERR_CONNECT_TIMEOUT'
+  }
+}
+
+Node.js v22.22.1
+◇ injected env (4) from .env
+[2026-12-20T13:43:41.032Z] === labeler cycle ===
+[2026-12-20T13:43:41.035Z] heartbeat: labeler alive
+node:internal/deps/undici/undici:16381
+      Error.captureStackTrace(err);
+            ^
+
+TypeError: fetch failed
+    at node:internal/deps/undici/undici:16381:13
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    at async getUnlabeledIssues (file:///root/nightshift/utils/github.mjs:14:16)
+    at async runLabelerStep (file:///root/nightshift/agents/labeler.mjs:104:18)
+    at async runCycle (file:///root/nightshift/utils/scheduler.mjs:8:5)
+    at async scheduleMainWorkflow (file:///root/nightshift/utils/scheduler.mjs:11:3)
+    at async file:///root/nightshift/index.mjs:50:3 {
+  [cause]: ConnectTimeoutError: Connect Timeout Error (attempted address: api.github.com:443, timeout: 10000ms)
+      at onConnectTimeout (node:internal/deps/undici/undici:1946:23)
+      at Immediate._onImmediate (node:internal/deps/undici/undici:1927:11)
+      at process.processImmediate (node:internal/timers:484:21) {
+    code: 'UND_ERR_CONNECT_TIMEOUT'
+  }
+}
+
+Node.js v22.22.1
+◇ injected env (4) from .env
+[2026-12-20T13:44:36.134Z] === labeler cycle ===
+[2026-12-20T13:44:36.138Z] heartbeat: labeler alive
+node:internal/deps/undici/undici:16381
+      Error.captureStackTrace(err);
+            ^
+
+TypeError: fetch failed
+    at node:internal/deps/undici/undici:16381:13
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    at async getUnlabeledIssues (file:///root/nightshift/utils/github.mjs:14:16)
+    at async runLabelerStep (file:///root/nightshift/agents/labeler.mjs:104:18)
+    at async runCycle (file:///root/nightshift/utils/scheduler.mjs:8:5)
+    at async scheduleMainWorkflow (file:///root/nightshift/utils/scheduler.mjs:11:3)
+    at async file:///root/nightshift/index.mjs:50:3 {
+  [cause]: ConnectTimeoutError: Connect Timeout Error (attempted address: api.github.com:443, timeout: 10000ms)
+      at onConnectTimeout (node:internal/deps/undici/undici:1946:23)
+      at Immediate._onImmediate (node:internal/deps/undici/undici:1927:11)
+      at process.processImmediate (node:internal/timers:484:21) {
+    code: 'UND_ERR_CONNECT_TIMEOUT'
+  }
+}
+
+Node.js v22.22.1
+◇ injected env (4) from .env
+[2026-12-20T13:45:31.090Z] === labeler cycle ===
+[2026-12-20T13:45:31.095Z] heartbeat: labeler alive
+[2026-12-20T13:45:32.638Z] found 0 issues, 0 new
+[2026-12-20T13:45:32.639Z] === labeler cycle complete ===
+[2026-12-20T13:45:32.641Z] === reporter cycle ===
+[2026-12-20T13:45:32.646Z] heartbeat: reporter alive
+[2026-12-20T13:45:32.686Z] found 0 new labeled issues since last report
+[2026-12-20T13:45:32.687Z] no new labeled issues to report
+[2026-12-20T13:45:32.689Z] === reporter cycle complete ===
+[2026-12-20T14:00:32.796Z] === labeler cycle ===
+[2026-12-20T14:00:32.811Z] heartbeat: labeler alive
+[2026-12-20T14:00:34.462Z] found 0 issues, 0 new
+[2026-12-20T14:00:34.463Z] === labeler cycle complete ===
+[2026-12-20T14:00:34.464Z] === reporter cycle ===
+[2026-12-20T14:00:34.469Z] heartbeat: reporter alive
+[2026-12-20T14:00:34.476Z] found 0 new labeled issues since last report
+[2026-12-20T14:00:34.476Z] no new labeled issues to report
+[2026-12-20T14:00:34.477Z] === reporter cycle complete ===
+[2026-12-20T14:15:32.906Z] === labeler cycle ===
+[2026-12-20T14:15:32.924Z] heartbeat: labeler alive
+[2026-12-20T14:15:34.648Z] found 0 issues, 0 new
+[2026-12-20T14:15:34.649Z] === labeler cycle complete ===
+[2026-12-20T14:15:34.650Z] === reporter cycle ===
+[2026-12-20T14:15:34.651Z] heartbeat: reporter alive
+[2026-12-20T14:15:34.658Z] found 0 new labeled issues since last report
+[2026-12-20T14:15:34.659Z] no new labeled issues to report
+[2026-12-20T14:15:34.660Z] === reporter cycle complete ===
+[2026-12-20T14:30:33.008Z] === labeler cycle ===
+[2026-12-20T14:30:33.030Z] heartbeat: labeler alive
+[2026-12-20T14:30:34.406Z] found 0 issues, 0 new
+[2026-12-20T14:30:34.407Z] === labeler cycle complete ===
+[2026-12-20T14:30:34.408Z] === reporter cycle ===
+[2026-12-20T14:30:34.410Z] heartbeat: reporter alive
+[2026-12-20T14:30:34.417Z] found 0 new labeled issues since last report
+[2026-12-20T14:30:34.418Z] no new labeled issues to report
+[2026-12-20T14:30:34.418Z] === reporter cycle complete ===
+[2026-12-20T14:45:33.108Z] === labeler cycle ===
+[2026-12-20T14:45:33.113Z] heartbeat: labeler alive
+[2026-12-20T14:45:34.353Z] found 0 issues, 0 new
+[2026-12-20T14:45:34.355Z] === labeler cycle complete ===
+[2026-12-20T14:45:34.356Z] === reporter cycle ===
+[2026-12-20T14:45:34.358Z] heartbeat: reporter alive
+[2026-12-20T14:45:34.368Z] found 0 new labeled issues since last report
+[2026-12-20T14:45:34.369Z] no new labeled issues to report
+[2026-12-20T14:45:34.373Z] === reporter cycle complete ===
+
+[SIGTERM] caught, saving state and exiting...
