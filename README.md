@@ -26,3 +26,9 @@ Night Shift runs two autonomous agents for GitHub issue triage and morning repor
 
 - **Unattended Run:** Ran from 08:25 to 14:45 UTC on 2026-12-20 with logs saved in `runs/`.
 - **Quality Gate:** The SonarQube quality gate passes on `main`.
+
+## AI tools used
+- Tirion (Sonar): built the project and rewrote this README.
+- GitHub Copilot (GPT-4.1) and free OpenRouter and Google models: used as Tirion's model providers, through their APIs.
+- Claude (Anthropic): used as a guide on a phone-only setup, and for several manual code patches (resume state, label rules, label API call).
+- At runtime the agents label issues with keyword rules and call no AI model.
