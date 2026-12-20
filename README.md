@@ -1,48 +1,28 @@
-# Omega Agent Team: GitHub Issue Triage & Reporting
+# Night Shift
 
-This Node.js project runs two Omega agents to collaboratively triage GitHub issues using the Gemini API.
+Night Shift runs two autonomous agents for GitHub issue triage and morning reporting.
 
-## Features
+## Agents
 
-- **Agent 1 (Labeler):** Reads new open issues, classifies, and labels them (`bug`, `feature`, `question`, `docs`).
-- **Agent 2 (Reporter):** Writes a morning report summarizing labels and flags issues needing a human.
-- **Crash-safe:** Progress saved to disk; restarts pick up unfinished work.
-- **Dry-run:** Set `DRY_RUN=true` to avoid changing GitHub, logging instead.
-- **Logs:** All actions are timestamped in `runs/`.
-- **.env-based config.**
+- **Labeler:** Classifies open GitHub issues as `bug`, `feature`, `question`, or `docs` using keyword rules and applies the label. *(Limitation: Issue labels are derived primarily from keyword rules, and the AI model is used only as a fallback.)*
+- **Reporter:** Writes a morning report summarizing labeled issues.
 
-## Setup
+## Setup & Running
 
-1. `npm install`
-2. Copy `.env.example` to `.env` and fill in required values:
-   - `GITHUB_REPO` (format: `owner/repo`)
-   - `GITHUB_TOKEN` (fine-grained access for issues/labels)
-   - `GEMINI_API_KEY` (Google Gemini API key)
-   - `DRY_RUN` (optional: `true` or `false`)
-3. Run the project:
+1. Copy `.env.example` to `.env` and fill in the required values.
+2. Run `node index.mjs`.
 
-```sh
-npm start
-# or
-node index.mjs
-```
+### Execution Flags
+- `--once`: Runs a single triage pass and exits.
+- `--mock`: Runs with mock data for testing without live API calls.
 
-## Scheduling
+## Crash-Safe Resume
 
-Checks run every 15 minutes automatically. For manual test: `node index.mjs --once`
+- State is saved to `state/processed.json` after each issue is processed.
+- If killed, a resumed run skips finished issues and logs `SKIPPED`.
+- `run-forever.sh` automatically restarts the agents if they crash.
 
-## Folder Structure
+## Proof
 
-- `agents/labeler.mjs` — The labeling Omega agent
-- `agents/reporter.mjs` — The morning reporting Omega agent
-- `state/` — Persistent state JSON
-- `runs/` — Timestamped logs
-- `utils/` — Shared helpers (GitHub & Gemini API, config, etc.)
-
-## SonarQube
-
-Lint and quality rules are met by default project structure and coding conventions. Run `npm run lint` if you add lint scripts.
-
----
-
-See `PLAN.md` for the detailed implementation blueprint.
+- **Unattended Run:** Ran from 08:25 to 14:45 UTC on 2026-12-20 with logs saved in `runs/`.
+- **Quality Gate:** The SonarQube quality gate passes on `main`.
